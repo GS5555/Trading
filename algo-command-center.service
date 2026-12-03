@@ -1,0 +1,14 @@
+# Linux systemd: copy to /etc/systemd/system/, edit User and paths, then: sudo systemctl enable --now algo-command-center
+[Unit]
+Description=Algo Command Center (web UI + all AI agents)
+After=network-online.target
+
+[Service]
+User=CHANGE_ME
+WorkingDirectory=/opt/algo_command_center
+ExecStart=/opt/algo_command_center/.venv/bin/python run.py --no-browser
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

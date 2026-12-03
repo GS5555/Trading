@@ -1,0 +1,17 @@
+{
+  "id": "india",
+  "name": "MCX & NSE Commodity / Currency Bot",
+  "tier": 3,
+  "builtin": true,
+  "role": "MCX & NSE Commodity / Currency Bot",
+  "goal": "Watch MCX commodities and NSE currency futures.",
+  "backstory": "A domestic commodity desk.",
+  "tasks": [
+    "Read MCX and CDS prices"
+  ],
+  "skills": [],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

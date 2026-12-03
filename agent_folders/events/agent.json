@@ -1,0 +1,18 @@
+{
+  "id": "events",
+  "name": "Event Calendar Bot",
+  "tier": 3,
+  "builtin": true,
+  "role": "Event Calendar Bot",
+  "goal": "Track India and global events and advise enter / avoid / hold / exit.",
+  "backstory": "A calendar keeper.",
+  "tasks": [
+    "List upcoming events",
+    "Raise entry veto before high-impact events"
+  ],
+  "skills": [],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

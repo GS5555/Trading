@@ -1,0 +1,18 @@
+{
+  "id": "compare",
+  "name": "Cross-Market Comparator Bot",
+  "tier": 3,
+  "builtin": true,
+  "role": "Cross-Market Comparator Bot",
+  "goal": "Compare MCX with global price x USDINR and flag divergence.",
+  "backstory": "An arbitrage watcher.",
+  "tasks": [
+    "Compute ratio z-score",
+    "Flag divergence / confirmation"
+  ],
+  "skills": [],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}
