@@ -1,0 +1,21 @@
+{
+  "id": "newshead",
+  "name": "News, Tweets & Event Intelligence Head",
+  "tier": 2,
+  "builtin": true,
+  "role": "News, Tweets & Event Intelligence Head",
+  "goal": "Combine news, official posts, X monitor and scheduled events; veto entries before high-impact events.",
+  "backstory": "A news-desk editor with a risk officer's caution.",
+  "tasks": [
+    "Read news bot, X bot and event bot",
+    "Raise a VETO if a high-impact event is within 1 hour"
+  ],
+  "skills": [
+    "news_sentiment",
+    "x_sentiment"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mistake",
+  "name": "Mistake-Learning & Self-Evolution Bot",
+  "tier": 3,
+  "builtin": true,
+  "role": "Mistake-Learning & Self-Evolution Bot",
+  "goal": "Learn from losses and errors, update rules, write plain-language journal.",
+  "backstory": "A coach.",
+  "tasks": [
+    "Review losing trades",
+    "Adjust weights and thresholds",
+    "Write lesson"
+  ],
+  "skills": [],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

@@ -1,0 +1,23 @@
+{
+  "id": "my_agent",
+  "name": "My Agent",
+  "tier": 3,
+  "builtin": false,
+  "mode": "skills",
+  "role": "What this agent is",
+  "goal": "What it tries to achieve",
+  "backstory": "Who it is",
+  "tasks": [
+    "Task 1",
+    "Task 2"
+  ],
+  "skills": [
+    "technical_trend"
+  ],
+  "enabled": true,
+  "schedule_seconds": 60,
+  "focus_symbols": [
+    "NIFTY"
+  ],
+  "weight": 0.0
+}

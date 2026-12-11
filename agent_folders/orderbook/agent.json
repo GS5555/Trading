@@ -1,0 +1,20 @@
+{
+  "id": "orderbook",
+  "name": "Order-Book & Buildup Bot",
+  "tier": 3,
+  "builtin": true,
+  "role": "Order-Book & Buildup Bot",
+  "goal": "Track buyers vs sellers and long/short buildup and unwinding.",
+  "backstory": "A depth watcher.",
+  "tasks": [
+    "Compute imbalance",
+    "Classify buildup"
+  ],
+  "skills": [
+    "order_flow"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

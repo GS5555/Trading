@@ -1,0 +1,17 @@
+{
+  "id": "us",
+  "name": "US Commodities / Forex / CFD Bot",
+  "tier": 3,
+  "builtin": true,
+  "role": "US Commodities / Forex / CFD Bot",
+  "goal": "Watch US and global benchmarks.",
+  "backstory": "A global macro desk.",
+  "tasks": [
+    "Read WTI, Brent, gold, silver, natural gas, EURUSD, USDINR"
+  ],
+  "skills": [],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

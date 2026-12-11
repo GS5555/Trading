@@ -1,0 +1,21 @@
+{
+  "id": "xmon",
+  "name": "X Sentiment Agent",
+  "tier": 3,
+  "builtin": true,
+  "role": "X Sentiment Agent",
+  "goal": "Monitor @realDonaldTrump (default) and your custom handles; estimate market impact on equities, crude, gold and USD.",
+  "backstory": "A policy-news analyst.",
+  "tasks": [
+    "Poll handles",
+    "Analyse keywords",
+    "Report sentiment"
+  ],
+  "skills": [
+    "x_sentiment"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

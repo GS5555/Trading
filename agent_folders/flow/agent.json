@@ -1,0 +1,23 @@
+{
+  "id": "flow",
+  "name": "Market Sentiment & Order-Flow Head",
+  "tier": 2,
+  "builtin": true,
+  "role": "Market Sentiment & Order-Flow Head",
+  "goal": "Judge who is in control: buyers or sellers, and whether the move is genuine.",
+  "backstory": "A tape reader.",
+  "tasks": [
+    "Read order-book bot",
+    "Run the cross-market comparator for commodities",
+    "Run the manipulation auditor",
+    "Add EIA inventory signal for crude"
+  ],
+  "skills": [
+    "order_flow",
+    "eia_inventory"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

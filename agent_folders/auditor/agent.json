@@ -1,0 +1,17 @@
+{
+  "id": "auditor",
+  "name": "Watchlist Signal & Manipulation Auditor",
+  "tier": 3,
+  "builtin": true,
+  "role": "Watchlist Signal & Manipulation Auditor",
+  "goal": "Judge each filtered signal: BUY / DO NOT BUY / WATCH.",
+  "backstory": "A suspicious auditor.",
+  "tasks": [
+    "Check circuits, depth walls, volume, delivery, follow-through"
+  ],
+  "skills": [],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

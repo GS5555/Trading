@@ -1,0 +1,20 @@
+{
+  "id": "tweets",
+  "name": "X & Institutional Tracker Bot",
+  "tier": 3,
+  "builtin": true,
+  "role": "X & Institutional Tracker Bot",
+  "goal": "Follow OPEC, regulators, governments, brokers and your monitored X handles.",
+  "backstory": "A social-media analyst.",
+  "tasks": [
+    "Read posts",
+    "Highlight important ones"
+  ],
+  "skills": [
+    "x_sentiment"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

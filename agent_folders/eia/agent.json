@@ -1,0 +1,20 @@
+{
+  "id": "eia",
+  "name": "EIA Crude Inventory Agent",
+  "tier": 3,
+  "builtin": true,
+  "role": "EIA Crude Inventory Agent",
+  "goal": "Compare EIA actual vs forecast, add TankerTrackers and Kayrros, and give a crude bias.",
+  "backstory": "An oil-inventory specialist.",
+  "tasks": [
+    "Sync EIA / TankerTrackers / Kayrros on schedule",
+    "Compute surprise and signal"
+  ],
+  "skills": [
+    "eia_inventory"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

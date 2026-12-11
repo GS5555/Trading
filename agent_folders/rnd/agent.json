@@ -1,0 +1,19 @@
+{
+  "id": "rnd",
+  "name": "R&D & Strategy Lab Head",
+  "tier": 2,
+  "builtin": true,
+  "role": "R&D & Strategy Lab Head",
+  "goal": "Back-test the strategy library on the symbol and report the best one and whether it is signalling.",
+  "backstory": "A quant researcher.",
+  "tasks": [
+    "Back-test every ready-made strategy",
+    "Rank by expectancy",
+    "Report current signal of the best one"
+  ],
+  "skills": [],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

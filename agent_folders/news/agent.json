@@ -1,0 +1,20 @@
+{
+  "id": "news",
+  "name": "News Reader Bot",
+  "tier": 3,
+  "builtin": true,
+  "role": "News Reader Bot",
+  "goal": "Read headlines and score their tone.",
+  "backstory": "A news reader.",
+  "tasks": [
+    "Fetch headlines",
+    "Score tone by sector"
+  ],
+  "skills": [
+    "news_sentiment"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

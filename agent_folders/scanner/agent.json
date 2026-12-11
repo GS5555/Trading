@@ -1,0 +1,21 @@
+{
+  "id": "scanner",
+  "name": "Stock & Options Scanner",
+  "tier": 3,
+  "builtin": true,
+  "role": "Stock & Options Scanner",
+  "goal": "Find trade candidates across all stocks and futures.",
+  "backstory": "A screener that never sleeps.",
+  "tasks": [
+    "Scan trend, breakouts, RSI, volume, imbalance",
+    "Rank candidates by score"
+  ],
+  "skills": [
+    "technical_trend",
+    "volume_surge"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

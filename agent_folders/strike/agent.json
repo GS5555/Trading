@@ -1,0 +1,21 @@
+{
+  "id": "strike",
+  "name": "Option Chain & Greeks Strike-Selector",
+  "tier": 3,
+  "builtin": true,
+  "role": "Option Chain & Greeks Strike-Selector",
+  "goal": "Recommend the best strike using OI, change in OI, IV and Greeks.",
+  "backstory": "An options specialist.",
+  "tasks": [
+    "Read PCR, max pain, OI walls",
+    "Compare ITM / ATM / OTM IV",
+    "Pick strike near delta 0.45"
+  ],
+  "skills": [
+    "oi_analysis"
+  ],
+  "enabled": true,
+  "schedule_seconds": 25,
+  "focus_symbols": [],
+  "weight": 1.0
+}

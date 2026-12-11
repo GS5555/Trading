@@ -1,0 +1,27 @@
+{
+  "last_run": {
+    "eia": "2026-12-02T23:28:04.463961-05:00",
+    "tankertrackers": "2026-12-02T23:28:04.465193-05:00",
+    "kayrros": "2026-12-02T23:28:04.466135-05:00"
+  },
+  "log": [
+    {
+      "time": "2026-12-02 23:28 ET",
+      "job": "kayrros",
+      "manual": false,
+      "note": "simulated data (demo mode)"
+    },
+    {
+      "time": "2026-12-02 23:28 ET",
+      "job": "tankertrackers",
+      "manual": false,
+      "note": "simulated data (demo mode)"
+    },
+    {
+      "time": "2026-12-02 23:28 ET",
+      "job": "eia",
+      "manual": false,
+      "note": "simulated data (demo mode)"
+    }
+  ]
+}
